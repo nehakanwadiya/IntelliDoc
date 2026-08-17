@@ -1,0 +1,30 @@
+# Data and trained artifacts (never commit source documents or dataset files)
+data/raw/*
+!data/raw/.gitkeep
+data/raw/sroie/
+data/processed/*
+!data/processed/.gitkeep
+models/*
+!models/.gitkeep
+uploads/*
+!uploads/.gitkeep
+reports/*.json
+reports/*.md
+!reports/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/

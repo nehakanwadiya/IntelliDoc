@@ -1,0 +1,18 @@
+dataset:
+  id: jsdnrs/ICDAR2019-SROIE
+  path: data/raw/sroie/hf_dataset
+  validation_ratio: 0.15
+model:
+  base_model: microsoft/layoutlmv3-base
+  output_dir: models/layoutlmv3-sroie
+  max_length: 512
+  learning_rate: 0.00005
+  epochs: 5
+  train_batch_size: 2
+  eval_batch_size: 2
+  seed: 42
+fields:
+  - company
+  - date
+  - address
+  - total
